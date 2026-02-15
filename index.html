@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Helper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ── Sidebar ── -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">SH</div>
+      <span class="logo-text">Scam Helper</span>
+    </div>
+
+    <button class="nav-btn active">AI Chat Help</button>
+    <button class="nav-btn">My Cases</button>
+    <button class="nav-btn">Info</button>
+    <button class="nav-btn">Contact Us</button>
+  </aside>
+
+  <!-- ── Main ── -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="chat-header-avatar">SH</div>
+      <div>
+        <div class="chat-header-name">Scam Helper</div>
+        <div class="chat-header-status">AI-powered scam detection</div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="messages" id="messages"></div>
+
+    <!-- Input -->
+    <div class="input-bar">
+      <textarea
+        id="userInput"
+        placeholder="Type or paste your message, email, or URL here..."
+        rows="1"
+      ></textarea>
+      <button class="send-btn" id="sendBtn" title="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
